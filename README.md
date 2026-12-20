@@ -1,45 +1,35 @@
-# NROS - Rise of Shinobi
 
-An offline, single-player Godot port of the NROS Roblox RPG. The project keeps the exported world editable as Godot scenes and retains the original assets where they were available.
+# NROS : Rise of Shinobi
 
-## Run the game
+An offline, single-player shinobi RPG. Explore the world, use jutsu, fight enemies, and build your character. No Roblox account or internet connection is needed.
 
-Open godot/project.godot with Godot 4.4.1 and press F5. For the portable Windows build, run build/NROS.exe with NROS.pck and Godot-LICENSE.txt beside it.
+## Windows installation
+
+Download and extract the complete game package, then run `NROS.exe`. Keep `NROS.pck` and the other files from the package in the same folder as the executable. Windows may show a first-run security prompt for an unrecognized app.
 
 ## Controls
 
-| Keys | Action |
-|---|---|
-| ZQSD / WASD | Move |
-| Right mouse | Hold to rotate camera; release for cursor |
-| Wheel | Zoom |
-| Space, Shift, Ctrl, R | Jump, run, dash, dodge |
-| 1–0, left mouse | Equip and use abilities |
-| T, M, P | Inventory, map, shop |
-| B, E | Bijuu toggle and interaction |
-| Esc | Menu and settings |
-| Shift+C, E/Q | Free camera and vertical movement |
+| Key or mouse | Action |
+| --- | --- |
+| ZQSD or WASD | Move |
+| Hold right mouse button | Rotate camera |
+| Mouse wheel | Zoom |
+| Space | Jump |
+| Shift | Run |
+| Ctrl | Dash |
+| R | Dodge |
+| 1–0 or left click | Select or use an ability |
+| T | Inventory |
+| M | Map |
+| P | Shop |
+| B | Toggle Bijuu |
+| E | Interact with nearby objects |
+| Esc | Open menu and settings |
 
-Saves are stored locally under Godot's user:// path. The game has no Roblox or network dependency.
+## Saves
 
-## Edit the world
+Your progress is saved locally on this PC. It does not use a cloud save. Avoid moving or deleting the game's save data if you want to keep your progress.
 
-Open godot/scenes/main.tscn and edit the regional scene instances in godot/regions. Konoha's entrance is in Zone_-1_2.tscn. Open the Land or Objects source scene to edit its geometry and materials. Use Make Unique before changing a shared material. Keep collision shapes aligned when moving objects. Scene changes save with Ctrl+S and persist when the game runs.
+## Notes
 
-## Rebuild the portable package
-
-With Godot 4.4.1 installed, run from the repository root in PowerShell:
-
-& C:\msys64\ucrt64\bin\python.exe converter/windows.py
-
-This updates the Windows executable package from the Godot project. Use F5 for editor runs while working on scenes or scripts.
-
-## Project notes
-
-- godot/scripts contains hand-maintained gameplay code.
-- godot/regions contains editable world areas.
-- godot/assets contains imported models, textures, and interface assets.
-- converter contains extraction, conversion, and packaging tools.
-- PROGRESS.md, FEATURE_PARITY.md, and BLOCKERS.md track migration status and known gaps.
-
-The Roblox source and Studio exports are kept as read-only inputs. Review asset permissions before distributing the game publicly.
+The game is a work in progress. Some original Roblox visuals and features could not be fully recovered, so a few areas, animations, and interface details may differ from the original.
