@@ -1,8 +1,4 @@
-# NROSRecomp
-A full PC recompilation of my Roblox Naruto themed RPG
-
-
-# NROS — Rise of Shinobi
+# NROS - Rise of Shinobi
 
 An offline, single-player Godot port of the NROS Roblox RPG. The project keeps the exported world editable as Godot scenes and retains the original assets where they were available.
 
