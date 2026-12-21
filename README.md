@@ -4,7 +4,7 @@
 An offline, single-player shinobi RPG. Explore the world, use jutsu, fight enemies, and build your character. No Roblox account or internet connection is needed.
 
 ## Windows installation
-This is a full PC recompilation of my roblox Naruto themed RPG fully self-made as i tried to recover many assets as possible, the logic was completely remade though
+This is a full PC recompilation of my roblox Naruto themed RPG fully self-made as I tried to recover many assets as possible, the logic was completely remade though
 
 Download and extract the complete game package, then run `shinobi.exe`. Keep `shinobi.pck` and the other files from the package in the same folder as the executable. Windows may show a first-run security prompt for an unrecognized app.
 
