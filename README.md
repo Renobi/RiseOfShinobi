@@ -5,7 +5,7 @@ An offline, single-player shinobi RPG. Explore the world, use jutsu, fight enemi
 
 ## Windows installation
 
-Download and extract the complete game package, then run `NROS.exe`. Keep `NROS.pck` and the other files from the package in the same folder as the executable. Windows may show a first-run security prompt for an unrecognized app.
+Download and extract the complete game package, then run `shinobi.exe`. Keep `shinobi.pck` and the other files from the package in the same folder as the executable. Windows may show a first-run security prompt for an unrecognized app.
 
 ## Controls
 
