@@ -1,7 +1,7 @@
 
 # NROS : Rise of Shinobi
 
-An offline, single-player shinobi RPG. Explore the world, use jutsu, fight enemies, and build your character. No Roblox account or internet connection is needed.
+An offline, single-player shinobi RPG. Explore the world, use jutsu, fight enemies, and build your character.
 
 ## Windows installation
 This is a full PC recompilation of my roblox Naruto themed RPG fully self-made as I tried to recover many assets as possible, the logic was completely remade though
